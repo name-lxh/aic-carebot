@@ -14,7 +14,7 @@
 # ============================================================================
 
 # --- HomeAssistant 连接 ---------------------------------------------------
-base_url: "http://192.168.8.206:8123"     # ★ 2026-10-24 现场 mDNS 实测地址     # 出厂示例；另有说法 192.168.1.190 / 192.168.1.240
+base_url: "http://192.168.8.190:8123"     # 出厂示例；另有说法 192.168.1.190 / 192.168.1.240
 
 # 令牌不要写在这里！优先级：环境变量 HA_TOKEN > rosparam ~token > ~token_file
 # 推荐做法：printf '%s' '<令牌>' | sudo tee /etc/carebot/ha_token >/dev/null && sudo chmod 600 /etc/carebot/ha_token
@@ -29,9 +29,10 @@ controllable:
   # ★ 2026-10-20 现场实测：那盏灯是**插在智能插座1 上**的，开插座 = 开灯。
   #   `light.deng_guang` 是个死实体（状态冻结在 16:32、turn_off 无效），不要用。
   light_bedroom:
-    entity_id: "switch.0xa4c13851dea5f1fb"
+    # ★ 2026-12-01：现场把风扇/电灯两个智能插座对调了，实体 ID 跟着换
+    entity_id: "switch.kai_guan_2"
     domain: switch
-    desc: "卧室电灯（插座1）"
+    desc: "卧室电灯（插座2，已与风扇对调）"
     on_state: "on"
     off_state: "off"
     verify_attempts: 12      # ★ 灯是 Zigbee 插座，状态回读慢，给 12×0.5 = 6 s
@@ -39,11 +40,12 @@ controllable:
 
   # 卧室窗帘（窗帘伴侣，cover 域）—— 赛题「卧室：电灯/窗帘控制」10 分
   curtain_bedroom:
-    entity_id: "cover.0x54ef441000e73bf7"
+    entity_id: "cover.0x54ef44100198ba8f"
     domain: cover
     desc: "卧室窗帘"
-    on_state: "open"
-    off_state: "closed"
+    # ★ 2026-12-01 现场：新窗帘伴侣方向相反，期望状态与动作一起对调
+    on_state: "closed"
+    off_state: "open"
     # ★ 2026-10-23：窗帘是电机执行器，从 closed 走到 open 要十几秒。
     #   原来的默认窗口（5×0.4 s ≈ 2 s，外层 3 次 ≈ 6 s）等不到，会误判"没能拉开"，
     #   而实际上它过一会儿自己就到位了。这里给 16×0.5 = 8 s / 次。
@@ -55,9 +57,10 @@ controllable:
   #   短暂判为掉线。放宽回读窗口（12×0.5=6 s/次，外层 3 次 ≈ 18 s），
   #   让它有时间重连；真掉线也只是慢一点，不会直接判失败。
   fan_kitchen:
-    entity_id: "switch.kaiguan01"
+    # ★ 2026-12-01：与电灯插座对调
+    entity_id: "switch.zhi_neng_cha_zuo_kai_guan_1"
     domain: switch
-    desc: "厨房风扇（插座2）"
+    desc: "厨房风扇（插座1，已与电灯对调）"
     on_state: "on"
     off_state: "off"
     verify_attempts: 12      # ★ 同灯：Zigbee 插座状态回读慢
@@ -80,20 +83,19 @@ sensors:
 
   # 客厅光照强度 —— 赛题「客厅：光照强度检测」5 分
   illuminance:
-    entity_id: "sensor.renti_illuminance"     # ★ 现场：窗帘伴侣的 illuminance 上报 unknown，人体传感器有真实读数
+    entity_id: "sensor.guang_zhao_chuan_gan_qi_illuminance"
     desc: "光照强度"
     unit: "lx"
 
   # 客厅温度 —— 赛题「客厅：温湿度检测」5 分
   temperature:
-    entity_id: "sensor.wendu_temperature"
+    entity_id: "sensor.wen_shi_du_chuan_gan_qi_temperature"
     desc: "温度"
     unit: "°C"
-    convert: "f_to_c"        # ★ 现场：该实体上报单位是 °F（73.94），播报要 °C
 
   # 客厅湿度 —— 赛题「客厅：温湿度检测」5 分
   humidity:
-    entity_id: "sensor.wendu_humidity"
+    entity_id: "sensor.wen_shi_du_chuan_gan_qi_humidity"
     desc: "湿度"
     unit: "%"
 
@@ -101,7 +103,7 @@ sensors:
   #  注意：这是「烟雾浓度」数值传感器，不是 on/off 型报警器。
   #  判定阈值现场标定：建议 > 50 视为异常（需按现场实物烟雾模块量程调整）。
   smoke:
-    entity_id: "sensor.0x54ef441000d0bcae_smoke_density"
+    entity_id: "sensor.0x54ef4410012b2427_gas_density"
     desc: "烟雾浓度"
     unit: ""
     threshold: 50            # 超过此值判定为「检测到烟雾」
@@ -113,7 +115,7 @@ sensors:
   #   必须在现场用 GET /api/states 全量枚举后填入下面两项。
   #   如果现场确实没有漏水传感器，改用串口网关 ADDR=4 的数据 2（见 iot_serial_bridge.py）。
   water_leak:
-    entity_id: "binary_sensor.shuijin_water_leak"            # ← 现场填写，例如 binary_sensor.0x..._water_leak
+    entity_id: "binary_sensor.0x54ef44100193118a_water_leak"            # ← 现场填写，例如 binary_sensor.0x..._water_leak
     desc: "漏水检测"
     on_state: "on"           # 漏水时 HA 上报的 state
     on_text: "检测到漏水，请及时处理"

@@ -287,8 +287,9 @@ class IotBridge(object):
     ACTION_SERVICE = {
         'on':    ('turn_on', True),
         'off':   ('turn_off', False),
-        'open':  ('open_cover', True),
-        'close': ('close_cover', False),
+        # ★ 2026-12-01 现场：新窗帘伴侣安装方向相反，open/close 对调
+        'open':  ('close_cover', True),
+        'close': ('open_cover', False),
         'stop':  ('stop_cover', None),
         'toggle': ('toggle', None),
     }

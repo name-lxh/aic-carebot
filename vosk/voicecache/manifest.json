@@ -1,0 +1,734 @@
+{
+ "一": {
+  "at": "2026-10-23 06:19:22",
+  "file": "7941da94db2a83c04d0d85ee45ecb1e3.wav",
+  "seconds": 0.83,
+  "source": "existing"
+ },
+ "七": {
+  "at": "2026-10-23 06:19:22",
+  "file": "aad6914f8f4e0871030b7c6814f752e6.wav",
+  "seconds": 0.94,
+  "source": "existing"
+ },
+ "万": {
+  "at": "2026-10-23 06:19:22",
+  "file": "9d03206671827d3678b69b71b3dd9338.wav",
+  "seconds": 0.86,
+  "source": "existing"
+ },
+ "三": {
+  "at": "2026-10-23 06:19:22",
+  "file": "e662ff59a0da04db4f9323b6b6197015.wav",
+  "seconds": 0.94,
+  "source": "existing"
+ },
+ "主人，有什么我能帮你的": {
+  "at": "2026-10-23 06:19:22",
+  "file": "f440fbf89c0233c64663423059c90477.wav",
+  "seconds": 2.95,
+  "source": "existing"
+ },
+ "九": {
+  "at": "2026-10-23 06:19:22",
+  "file": "9b4851f85d53f5b6117f5ad823d1e18c.wav",
+  "seconds": 0.97,
+  "source": "existing"
+ },
+ "书房": {
+  "at": "2026-10-23 06:19:37",
+  "file": "7260b349a0fc9f487fc190c7941466da.wav",
+  "seconds": 1.19,
+  "source": "baidu_gettts"
+ },
+ "书房漏水传感器尚未配置，请检查设备映射": {
+  "at": "2026-10-23 06:19:22",
+  "file": "e6cb793b86998f5df4ee364aa08666ce.wav",
+  "seconds": 5.4,
+  "source": "existing"
+ },
+ "书房漏水检测：正常": {
+  "at": "2026-10-23 06:19:30",
+  "file": "4eb53dd1fb3ff36e0804b5faacfa226e.wav",
+  "seconds": 3.02,
+  "source": "baidu_gettts"
+ },
+ "二": {
+  "at": "2026-10-23 06:19:22",
+  "file": "2d8be272c9e78713e31e5c0c165422bb.wav",
+  "seconds": 0.86,
+  "source": "existing"
+ },
+ "二维码识别成功": {
+  "at": "2026-10-23 06:19:22",
+  "file": "654e7682dfc08774088b9a090372f437.wav",
+  "seconds": 2.23,
+  "source": "existing"
+ },
+ "五": {
+  "at": "2026-10-23 06:19:22",
+  "file": "1fcc29d077c043016d325c68d328187f.wav",
+  "seconds": 0.9,
+  "source": "existing"
+ },
+ "光照强度": {
+  "at": "2026-10-23 06:19:22",
+  "file": "32920c2cd1726baec7a283a6fe991f37.wav",
+  "seconds": 1.58,
+  "source": "existing"
+ },
+ "八": {
+  "at": "2026-10-23 06:19:22",
+  "file": "edf1acd5c6576c6d0eac12a8127b3830.wav",
+  "seconds": 0.86,
+  "source": "existing"
+ },
+ "六": {
+  "at": "2026-10-23 06:19:22",
+  "file": "61b453523d86ac98afd3c98bdf1b0f9d.wav",
+  "seconds": 0.9,
+  "source": "existing"
+ },
+ "勒克斯": {
+  "at": "2026-10-23 06:19:22",
+  "file": "9d6ce3da2d5a12112a2fe0207b754e82.wav",
+  "seconds": 1.3,
+  "source": "existing"
+ },
+ "十": {
+  "at": "2026-10-23 06:19:22",
+  "file": "181245720b7774e764cf1000e569d5d2.wav",
+  "seconds": 0.97,
+  "source": "existing"
+ },
+ "千": {
+  "at": "2026-10-23 06:19:22",
+  "file": "c821e5223135e2a6d01c36f3064d30f6.wav",
+  "seconds": 0.94,
+  "source": "existing"
+ },
+ "卧室电灯已打开": {
+  "at": "2026-10-23 06:19:22",
+  "file": "2ccaeb96de4269252ccfd3cfd1775220.wav",
+  "seconds": 2.34,
+  "source": "existing"
+ },
+ "卧室电灯已打开，窗帘已拉开": {
+  "at": "2026-10-23 06:19:22",
+  "file": "5a99944233bbfc2120e864293c337272.wav",
+  "seconds": 3.89,
+  "source": "existing"
+ },
+ "卧室电灯已打开，窗帘没能拉开": {
+  "at": "2026-10-23 06:19:22",
+  "file": "d0b5f9c99b740bed7dd056e0057a8816.wav",
+  "seconds": 4.14,
+  "source": "existing"
+ },
+ "卧室设备控制失败，请检查继电器": {
+  "at": "2026-10-23 06:19:22",
+  "file": "ae46cf0bf579343fc88a3da1819ea631.wav",
+  "seconds": 4.25,
+  "source": "existing"
+ },
+ "厨房烟雾检测": {
+  "at": "2026-10-23 06:19:37",
+  "file": "24683e45975d1d9d0038de63ae198f0f.wav",
+  "seconds": 2.12,
+  "source": "baidu_gettts"
+ },
+ "厨房烟雾检测：正常": {
+  "at": "2026-10-23 06:19:28",
+  "file": "ba244eafe362d54db1a3a9ee7ec8813d.wav",
+  "seconds": 2.92,
+  "source": "baidu_gettts"
+ },
+ "厨房烟雾浓度": {
+  "at": "2026-10-23 06:19:22",
+  "file": "09107ecc56d5de4141c340c4fd42b25c.wav",
+  "seconds": 2.05,
+  "source": "existing"
+ },
+ "厨房风扇未能打开，请检查继电器": {
+  "at": "2026-10-23 06:19:22",
+  "file": "d6f5d98c88c94146c4b6940bc673e206.wav",
+  "seconds": 4.39,
+  "source": "existing"
+ },
+ "四": {
+  "at": "2026-10-23 06:19:22",
+  "file": "21716cf311071e8d339b611c8bdce9e4.wav",
+  "seconds": 0.94,
+  "source": "existing"
+ },
+ "好的正在去": {
+  "at": "2026-10-23 06:19:49",
+  "file": "1a9a34f7d222d599c3cc83ac99c5c73e.wav",
+  "seconds": 1.94,
+  "source": "baidu_gettts"
+ },
+ "好的正在去书房": {
+  "at": "2026-10-23 06:19:43",
+  "file": "5ed2fac3f897beb21d3aacf2838c8356.wav",
+  "seconds": 2.38,
+  "source": "baidu_gettts"
+ },
+ "好的正在去卧室": {
+  "at": "2026-10-23 06:19:38",
+  "file": "8eb93b666828adbaa15ba660da4a1dc7.wav",
+  "seconds": 2.27,
+  "source": "baidu_gettts"
+ },
+ "好的正在去厨房": {
+  "at": "2026-10-23 06:19:40",
+  "file": "9ee140194984bed958b5fe0f5027c2d2.wav",
+  "seconds": 2.34,
+  "source": "baidu_gettts"
+ },
+ "好的正在去客厅": {
+  "at": "2026-10-23 06:19:38",
+  "file": "98d2f2d802550886e49c1cfe64cfcea3.wav",
+  "seconds": 2.23,
+  "source": "baidu_gettts"
+ },
+ "好的，我随时都在": {
+  "at": "2026-10-23 06:19:22",
+  "file": "cafd0c0c16cf74cd679c5d7882319ec8.wav",
+  "seconds": 2.45,
+  "source": "existing"
+ },
+ "好的，正在去": {
+  "at": "2026-10-23 06:19:49",
+  "file": "2c2e31dbab8bccca273cdb3a559f612b.wav",
+  "seconds": 2.02,
+  "source": "baidu_gettts"
+ },
+ "好的，正在去书房": {
+  "at": "2026-10-23 06:19:42",
+  "file": "8cd573dade6c331a69b8d1cc2a56a4ef.wav",
+  "seconds": 2.63,
+  "source": "baidu_gettts"
+ },
+ "好的，正在去卧室": {
+  "at": "2026-10-23 06:19:32",
+  "file": "1cff88c80b314eead9b74e9fca2a686a.wav",
+  "seconds": 2.56,
+  "source": "baidu_gettts"
+ },
+ "好的，正在去厨房": {
+  "at": "2026-10-23 06:19:39",
+  "file": "4e53a1b840efe60d46f9adb90f2ad813.wav",
+  "seconds": 2.59,
+  "source": "baidu_gettts"
+ },
+ "好的，正在去客厅": {
+  "at": "2026-10-23 06:19:34",
+  "file": "5a20774fc1885cac92ff66f546656e50.wav",
+  "seconds": 2.52,
+  "source": "baidu_gettts"
+ },
+ "巡视顺序是": {
+  "at": "2026-10-23 06:19:47",
+  "file": "65d7e5cd3c67953fac396ca7a8b026e6.wav",
+  "seconds": 1.94,
+  "source": "baidu_gettts"
+ },
+ "巡视顺序是厨房然后卧室然后书房": {
+  "at": "2026-10-23 06:19:35",
+  "file": "448d07ab855388cf6ac9ce3889817d02.wav",
+  "seconds": 4.72,
+  "source": "baidu_gettts"
+ },
+ "巡视顺序是：厨房，然后卧室，然后书房": {
+  "at": "2026-10-23 06:19:25",
+  "file": "a0991bf43fd2e31c3506278924c99494.wav",
+  "seconds": 5.29,
+  "source": "baidu_gettts"
+ },
+ "已关闭风扇和电灯": {
+  "at": "2026-10-23 06:19:22",
+  "file": "ce8963d8aff1de34165f2e4d5574b7f9.wav",
+  "seconds": 2.52,
+  "source": "existing"
+ },
+ "已到达": {
+  "at": "2026-10-23 06:19:48",
+  "file": "0f4182b06d9dc2d9c2f9a25153cf57d9.wav",
+  "seconds": 1.3,
+  "source": "baidu_gettts"
+ },
+ "已到达书房": {
+  "at": "2026-10-23 06:19:30",
+  "file": "a6efc77ec78c0311fd6a509374274767.wav",
+  "seconds": 1.87,
+  "source": "baidu_gettts"
+ },
+ "已到达卧室": {
+  "at": "2026-10-23 06:19:29",
+  "file": "8841ce5f4e9325190de9eac7d4144b99.wav",
+  "seconds": 1.76,
+  "source": "baidu_gettts"
+ },
+ "已到达厨房": {
+  "at": "2026-10-23 06:19:28",
+  "file": "4c2e0cf7bfc839801c313e96130d7a64.wav",
+  "seconds": 1.84,
+  "source": "baidu_gettts"
+ },
+ "已到达客厅": {
+  "at": "2026-10-23 06:19:44",
+  "file": "6c30fa07d304f1e27a3edc56f1e43540.wav",
+  "seconds": 1.8,
+  "source": "baidu_gettts"
+ },
+ "已打开厨房风扇，保持空气流通": {
+  "at": "2026-10-23 06:19:22",
+  "file": "cb4d17d89c379156cbb712cac03e2b0a.wav",
+  "seconds": 4.03,
+  "source": "existing"
+ },
+ "已经关灯了": {
+  "at": "2026-10-23 06:19:31",
+  "file": "e9c8257343446b86b6430384ef75af14.wav",
+  "seconds": 1.66,
+  "source": "baidu_gettts"
+ },
+ "已经关闭窗帘了": {
+  "at": "2026-10-23 06:19:33",
+  "file": "d1ae25a21104656df37a902f12d6dc94.wav",
+  "seconds": 2.16,
+  "source": "baidu_gettts"
+ },
+ "已经关闭风扇了": {
+  "at": "2026-10-23 06:19:45",
+  "file": "208407c1cff8f2fd6ac8de12990a158a.wav",
+  "seconds": 2.16,
+  "source": "baidu_gettts"
+ },
+ "已经到达": {
+  "at": "2026-10-23 06:19:48",
+  "file": "bc677d826993c0fec2030748a8654f97.wav",
+  "seconds": 1.48,
+  "source": "baidu_gettts"
+ },
+ "已经到达书房": {
+  "at": "2026-10-23 06:19:42",
+  "file": "110ab9dc7a1ee18ae1e237cb266a3067.wav",
+  "seconds": 2.05,
+  "source": "baidu_gettts"
+ },
+ "已经到达卧室": {
+  "at": "2026-10-23 06:19:33",
+  "file": "2be5f09e1be47d0bf44372dace6890ea.wav",
+  "seconds": 1.94,
+  "source": "baidu_gettts"
+ },
+ "已经到达厨房": {
+  "at": "2026-10-23 06:19:39",
+  "file": "c2d74d99b71ece7761a535f3f1b2d60d.wav",
+  "seconds": 2.02,
+  "source": "baidu_gettts"
+ },
+ "已经到达客厅": {
+  "at": "2026-10-23 06:19:35",
+  "file": "3a76f0522c8cfb2699081d6d9ef7d12a.wav",
+  "seconds": 1.94,
+  "source": "baidu_gettts"
+ },
+ "已经打开灯了": {
+  "at": "2026-10-23 06:19:34",
+  "file": "ece8344f73a05b7ef930ef8a4ecce785.wav",
+  "seconds": 1.87,
+  "source": "baidu_gettts"
+ },
+ "已经打开窗帘了": {
+  "at": "2026-10-23 06:19:46",
+  "file": "35bf6146fcc5e28df747975cacb6b9aa.wav",
+  "seconds": 2.2,
+  "source": "baidu_gettts"
+ },
+ "已经打开风扇了": {
+  "at": "2026-10-23 06:19:31",
+  "file": "c751a5058c0a64c32887c53a9d820cf8.wav",
+  "seconds": 2.16,
+  "source": "baidu_gettts"
+ },
+ "已返回起点，任务结束": {
+  "at": "2026-10-23 06:19:22",
+  "file": "fa5e0a141adae78ce9261b6132bb9e90.wav",
+  "seconds": 2.95,
+  "source": "existing"
+ },
+ "开始执行任务": {
+  "at": "2026-10-23 06:19:22",
+  "file": "a34c24719b7f8567c19eb8ace6a796d6.wav",
+  "seconds": 2.05,
+  "source": "existing"
+ },
+ "开始跌倒检测": {
+  "at": "2026-10-23 06:19:22",
+  "file": "7b90afc797ebaf83eccff17c3329fc3c.wav",
+  "seconds": 2.16,
+  "source": "existing"
+ },
+ "异常": {
+  "at": "2026-10-23 06:19:22",
+  "file": "c195df63086a73016c53d6928444a061.wav",
+  "seconds": 1.12,
+  "source": "existing"
+ },
+ "当前客厅环境：": {
+  "at": "2026-10-23 06:19:22",
+  "file": "eb66a76f62767513ed9b3d7c6e471fcc.wav",
+  "seconds": 1.87,
+  "source": "existing"
+ },
+ "当前客厅环境：光照强度 41.0lx，温度 30.6°C，湿度 37.5%": {
+  "at": "2026-10-23 06:19:26",
+  "file": "94abd986e6cf4c2f6b99d555107f4747.wav",
+  "seconds": 9.94,
+  "source": "baidu_gettts"
+ },
+ "当前室内温度": {
+  "at": "2026-10-23 06:19:22",
+  "file": "bc2ba726ebe188e0bf962ad46c2fa34c.wav",
+  "seconds": 2.02,
+  "source": "existing"
+ },
+ "当前室内温度 30.6 摄氏度": {
+  "at": "2026-10-23 06:19:32",
+  "file": "5394c21dabd514d38999df9344796d32.wav",
+  "seconds": 3.53,
+  "source": "baidu_gettts"
+ },
+ "您当前的心率是": {
+  "at": "2026-10-23 06:19:22",
+  "file": "214a9da002dc8560a7412ea0cc6fc4dc.wav",
+  "seconds": 2.23,
+  "source": "existing"
+ },
+ "您当前的心率是 76 次每分": {
+  "at": "2026-10-23 06:19:29",
+  "file": "40e3c0d14cab6a3f0f228790fdb12368.wav",
+  "seconds": 3.64,
+  "source": "baidu_gettts"
+ },
+ "我在": {
+  "at": "2026-10-23 06:19:22",
+  "file": "b7669c4218782c0035b6383623e19b29.wav",
+  "seconds": 1.04,
+  "source": "existing"
+ },
+ "我在客厅再看一圈二维码": {
+  "at": "2026-10-23 06:19:22",
+  "file": "ffe51d2e945b3d881c8c52f53b506eb5.wav",
+  "seconds": 3.17,
+  "source": "existing"
+ },
+ "我开始转一圈找二维码": {
+  "at": "2026-10-23 06:19:22",
+  "file": "da79511d0ba37c962a32d1b0c640a498.wav",
+  "seconds": 3.13,
+  "source": "existing"
+ },
+ "执行失败，请再试一次": {
+  "at": "2026-10-23 06:19:22",
+  "file": "fffb284c58e92640521373c0fd9c69f4.wav",
+  "seconds": 3.02,
+  "source": "existing"
+ },
+ "摄氏度": {
+  "at": "2026-10-23 06:19:22",
+  "file": "d9ea4c0993fb2af778cc19c94e5a83e3.wav",
+  "seconds": 1.3,
+  "source": "existing"
+ },
+ "时间到，我先去忙了": {
+  "at": "2026-10-23 06:19:22",
+  "file": "4335c1673ad47da608eafb6fe153655b.wav",
+  "seconds": 2.7,
+  "source": "existing"
+ },
+ "暂时不能控制设备": {
+  "at": "2026-10-23 06:19:22",
+  "file": "d28e0a39e65035a89eb6b0dd7db2f953.wav",
+  "seconds": 2.45,
+  "source": "existing"
+ },
+ "暂时没有收到心率数据": {
+  "at": "2026-10-23 06:19:22",
+  "file": "66d50116f614005e07e8934e7b459cc5.wav",
+  "seconds": 3.02,
+  "source": "existing"
+ },
+ "暂时读不到温度": {
+  "at": "2026-10-23 06:19:22",
+  "file": "d37d4de641b90c222cc16976c3c30f9c.wav",
+  "seconds": 2.2,
+  "source": "existing"
+ },
+ "未检测到跌倒，环境正常": {
+  "at": "2026-10-23 06:19:22",
+  "file": "6a552927045b289049d9d90ec84943f4.wav",
+  "seconds": 3.28,
+  "source": "existing"
+ },
+ "未能读取厨房烟雾传感器数据": {
+  "at": "2026-10-23 06:19:22",
+  "file": "2050916536f3c36d72bbb600a5aa9a74.wav",
+  "seconds": 3.64,
+  "source": "existing"
+ },
+ "检测": {
+  "at": "2026-10-23 06:19:37",
+  "file": "69d6005038fe5da6e6f1bd8906155349.wav",
+  "seconds": 1.15,
+  "source": "baidu_gettts"
+ },
+ "检测到漏水，正在关闭进水阀": {
+  "at": "2026-10-23 06:19:22",
+  "file": "5021fef3344e6ea0bf1b277ddde2221c.wav",
+  "seconds": 3.78,
+  "source": "existing"
+ },
+ "检测到疑似跌倒，请及时处理": {
+  "at": "2026-10-23 06:19:22",
+  "file": "4bc83aa23958aa4185dd3c2ca2043e39.wav",
+  "seconds": 3.74,
+  "source": "existing"
+ },
+ "次每分": {
+  "at": "2026-10-23 06:19:22",
+  "file": "f6ad805a1f6e198145820ddf69f9d08d.wav",
+  "seconds": 1.33,
+  "source": "existing"
+ },
+ "次身份核验": {
+  "at": "2026-10-23 06:19:36",
+  "file": "020a1c2fb394571aed456ad31f565118.wav",
+  "seconds": 1.8,
+  "source": "baidu_gettts"
+ },
+ "正在去": {
+  "at": "2026-10-23 06:19:50",
+  "file": "0fcaaf66cf6f5ca156d7f3c14314935c.wav",
+  "seconds": 1.33,
+  "source": "baidu_gettts"
+ },
+ "正在去书房": {
+  "at": "2026-10-23 06:19:44",
+  "file": "f5bfe1894847305f09165693648c4c3a.wav",
+  "seconds": 1.91,
+  "source": "baidu_gettts"
+ },
+ "正在去卧室": {
+  "at": "2026-10-23 06:19:41",
+  "file": "3114922c7fe04e6fba7b1e71942ab4a5.wav",
+  "seconds": 1.84,
+  "source": "baidu_gettts"
+ },
+ "正在去厨房": {
+  "at": "2026-10-23 06:19:40",
+  "file": "f7556790f8339540f95b5bbf13850268.wav",
+  "seconds": 1.91,
+  "source": "baidu_gettts"
+ },
+ "正在去客厅": {
+  "at": "2026-10-23 06:19:45",
+  "file": "64592513683a405916902295482e1cce.wav",
+  "seconds": 1.76,
+  "source": "baidu_gettts"
+ },
+ "正常": {
+  "at": "2026-10-23 06:19:22",
+  "file": "fd6e80f1e0199d6ecc3ee81ae04aa9ef.wav",
+  "seconds": 1.12,
+  "source": "existing"
+ },
+ "没听清，请再说一次": {
+  "at": "2026-10-23 06:19:22",
+  "file": "4698f4d5af02f31b88426b22218072af.wav",
+  "seconds": 2.88,
+  "source": "existing"
+ },
+ "没找到，我退一点再看看": {
+  "at": "2026-10-23 06:19:22",
+  "file": "639d439aeb6160681ba496f97fade10c.wav",
+  "seconds": 3.13,
+  "source": "existing"
+ },
+ "没有到达核验点，继续巡视": {
+  "at": "2026-10-23 06:19:22",
+  "file": "cdffca407a0f55c4ca2bad3d6192982e.wav",
+  "seconds": 3.46,
+  "source": "existing"
+ },
+ "没有得到顺序，按默认 卧室、厨房、书房 执行": {
+  "at": "2026-10-23 06:19:22",
+  "file": "fb5afbd01e2283dc892e89ed9a4dcd30.wav",
+  "seconds": 5.51,
+  "source": "existing"
+ },
+ "没有识别到主人，请看镜头再试一次": {
+  "at": "2026-10-23 06:19:22",
+  "file": "6ff0a3e081a0fc26ebb93a5f7c3232f5.wav",
+  "seconds": 4.43,
+  "source": "existing"
+ },
+ "没能到达": {
+  "at": "2026-10-23 06:19:50",
+  "file": "85dc2836dfcff0dc580854aa0024f874.wav",
+  "seconds": 1.51,
+  "source": "baidu_gettts"
+ },
+ "没能到达书房": {
+  "at": "2026-10-23 06:19:43",
+  "file": "a41fe14e5e746b7775f3fb7fbda70dc2.wav",
+  "seconds": 2.05,
+  "source": "baidu_gettts"
+ },
+ "没能到达卧室": {
+  "at": "2026-10-23 06:19:41",
+  "file": "06aba579dfbbc33584b63fad6da030d6.wav",
+  "seconds": 1.98,
+  "source": "baidu_gettts"
+ },
+ "没能到达厨房": {
+  "at": "2026-10-23 06:19:40",
+  "file": "785a7260bb48afdd590e4507d3651cf1.wav",
+  "seconds": 2.05,
+  "source": "baidu_gettts"
+ },
+ "没能到达客厅": {
+  "at": "2026-10-23 06:19:44",
+  "file": "6b4b8b30e2fc53cbca33bf83bf87bb0f.wav",
+  "seconds": 1.98,
+  "source": "baidu_gettts"
+ },
+ "温度": {
+  "at": "2026-10-23 06:19:22",
+  "file": "c9bf0b889af97ed6328981992a0ff32e.wav",
+  "seconds": 1.04,
+  "source": "existing"
+ },
+ "湿度": {
+  "at": "2026-10-23 06:19:22",
+  "file": "fad8fb07ebca7014fe83fe2177930469.wav",
+  "seconds": 1.12,
+  "source": "existing"
+ },
+ "漏水": {
+  "at": "2026-10-23 06:19:22",
+  "file": "e759bc7f97b32a6f185bf46e86e6d91a.wav",
+  "seconds": 1.15,
+  "source": "existing"
+ },
+ "漏水检测": {
+  "at": "2026-10-23 06:19:47",
+  "file": "48a900e94f04606654745a7108fd2e04.wav",
+  "seconds": 1.66,
+  "source": "baidu_gettts"
+ },
+ "点": {
+  "at": "2026-10-23 06:19:22",
+  "file": "be604f8b7ec5e80288b091ee12bbab7f.wav",
+  "seconds": 0.94,
+  "source": "existing"
+ },
+ "烟雾检测": {
+  "at": "2026-10-23 06:19:46",
+  "file": "8b3b777c1085ea811f86da9d9bd8950e.wav",
+  "seconds": 1.51,
+  "source": "baidu_gettts"
+ },
+ "烟雾状态": {
+  "at": "2026-10-23 06:19:22",
+  "file": "29f243c4e617bfbceb9a7deefc7cac39.wav",
+  "seconds": 1.48,
+  "source": "existing"
+ },
+ "然后": {
+  "at": "2026-10-23 06:19:47",
+  "file": "e8d2a3a2d3ccd3914d1652ea1dbadd6a.wav",
+  "seconds": 1.15,
+  "source": "baidu_gettts"
+ },
+ "环境传感器读取失败": {
+  "at": "2026-10-23 06:19:22",
+  "file": "2b7f668fd6bd8a0c090302e0ae5f29b8.wav",
+  "seconds": 2.81,
+  "source": "existing"
+ },
+ "百": {
+  "at": "2026-10-23 06:19:22",
+  "file": "81ec89a2a8c427885150b044cf3b7c71.wav",
+  "seconds": 0.94,
+  "source": "existing"
+ },
+ "百分之": {
+  "at": "2026-10-23 06:19:22",
+  "file": "1abd5ed620f9ae0c462df39fd81e6e66.wav",
+  "seconds": 1.3,
+  "source": "existing"
+ },
+ "窗帘已拉开，电灯没能打开": {
+  "at": "2026-10-23 06:19:22",
+  "file": "36e18deb7a3ce4354fd4ddab3e1843a7.wav",
+  "seconds": 3.71,
+  "source": "existing"
+ },
+ "请保持静止，正在检测": {
+  "at": "2026-10-23 06:19:22",
+  "file": "eb78962a9a8e266e9494502fd130c775.wav",
+  "seconds": 3.1,
+  "source": "existing"
+ },
+ "请在摄像头前停留正在进行第": {
+  "at": "2026-10-23 06:19:36",
+  "file": "2953d462c8f577835dd835b063dbbf6d.wav",
+  "seconds": 4.21,
+  "source": "baidu_gettts"
+ },
+ "请在摄像头前停留，正在进行第1次身份核验": {
+  "at": "2026-10-23 06:19:27",
+  "file": "50240cf256373a48df0aedf3b1ab7cf9.wav",
+  "seconds": 5.33,
+  "source": "baidu_gettts"
+ },
+ "负": {
+  "at": "2026-10-23 06:19:22",
+  "file": "2ec7f23a40c733f574e8df53d74e2b35.wav",
+  "seconds": 0.94,
+  "source": "existing"
+ },
+ "跌倒检测未启动，继续返回起点": {
+  "at": "2026-10-23 06:19:22",
+  "file": "f6bc2dc42720365a630190ab70a493f6.wav",
+  "seconds": 4.07,
+  "source": "existing"
+ },
+ "身份核验通过，欢迎回家": {
+  "at": "2026-10-23 06:19:22",
+  "file": "d229d37506abf800406105712a452f0d.wav",
+  "seconds": 3.31,
+  "source": "existing"
+ },
+ "那我先忙了": {
+  "at": "2026-10-23 06:19:22",
+  "file": "e7f974bc207709c7622ea804130a1afa.wav",
+  "seconds": 1.8,
+  "source": "existing"
+ },
+ "零": {
+  "at": "2026-10-23 06:19:22",
+  "file": "777fda6c519cd062e6d8414e96a4605e.wav",
+  "seconds": 0.94,
+  "source": "existing"
+ },
+ "风扇已经关掉了": {
+  "at": "2026-10-23 06:19:31",
+  "file": "4dd6a399f17d925be702681d87a8ac30.wav",
+  "seconds": 2.23,
+  "source": "baidu_gettts"
+ }
+}

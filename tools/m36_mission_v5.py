@@ -157,7 +157,7 @@ HR_PORT = 9999
 HR_LISTEN = 1.8           # 等一帧的时长（ESP32 约 1 Hz，1.8 s 足够）
 HR_MAX_AGE = 10.0         # 缓存超过这么久就当作没有数据
 HR_MIN, HR_MAX = 30.0, 200.0
-HR_SAY_FALLBACK = True    # 没数据时也播一句"暂时没有收到心率数据"
+HR_SAY_FALLBACK = False   # 2026-12-01 现场要求：没数据就静默，不播报
 
 # ---- 房间停留 ----
 USE_DOOR_LEGS = False     # ★ 是否经过"门口"航点（现场实测设为 False 更稳）
@@ -404,6 +404,14 @@ def _u(s):
 class RosDevices(object):
     def __init__(self, fake_face=False, fake_iot=False):
         self.say_pub = rospy.Publisher('/voice/say', String, queue_size=20)
+        # ★ 2026-12-01：播报回执（tts_play 播完一句就发一条 /voice/said）
+        self.said_lock = threading.Lock()
+        self.said_text = None
+        self.said_at = 0.0
+        try:
+            rospy.Subscriber('/voice/said', String, self._on_said, queue_size=10)
+        except Exception:
+            pass
         # 厂商讯飞离线 TTS（小燕）订阅 /voice_words，音质比 voice_bridge 退化用的
         # espeak -v zh 好得多；有订阅者就优先发它
         self.xf_pub = rospy.Publisher('/voice_words', String, queue_size=20)
@@ -420,6 +428,42 @@ class RosDevices(object):
         self.fake_face = fake_face
         self.fake_iot = fake_iot
         self._stub = StubDevices()
+
+    def _on_said(self, msg):
+        try:
+            text = msg.data.decode('utf-8') if isinstance(msg.data, str) else msg.data
+        except Exception:
+            text = u''
+        with self.said_lock:
+            self.said_text = (text or u'').strip()
+            self.said_at = time.time()
+        print(u'  [回执] %s' % (text or u'')[:24])
+
+    def wait_said(self, text, timeout=40.0):
+        """等 tts_play 真正播完 text（回执 /voice/said）。超时返回 False。
+
+        匹配放宽：完全相等、或前 10 个字相同都算（防止标点/空格差异导致永远等不到）。
+        """
+        want = (text or u'').strip()
+        head = want[:10]
+        t_end = time.time() + timeout
+        while time.time() < t_end and not rospy.is_shutdown():
+            with self.said_lock:
+                got, at = self.said_text or u'', self.said_at
+            if got and (got == want or (head and (got.startswith(head) or want.startswith(got[:10])))):
+                return True
+            rospy.sleep(0.1)
+        return False
+
+    def say_wait(self, text, extra=0.6):
+        """播报并**等它播完**再返回（按字数估算，中文约 0.25 s/字）。
+
+        ★ 2026-12-01：原来 say() 只发布不等待，导致"环境播报/核验通过"还在播，
+        车已经开始下一段导航，现场看起来像"边说边走"。关键播报改用本方法。
+        """
+        self.say(text)
+        dur = 0.25 * len(text or u'') + extra
+        rospy.sleep(min(6.0, max(0.8, dur)))
 
     def say(self, text):
         self.said.append(text)
@@ -857,6 +901,23 @@ class Mission(object):
         self.qr_early_payload = None  # V106：途中扫描点提前读到的码
 
     # ---- 小工具 ----
+    def say_until_said(self, text, timeout=40.0):
+        """播报并等 tts_play 回执（真播完才返回）；超时则按 timeout 等待后继续。
+
+        ★ 2026-12-01 现场要求：必须"接收到'欢迎回家'"才允许移动；
+        收不到回执就在原地等满 timeout（人脸点默认 40 s）。
+        """
+        self.dev.say(text)
+        got = self.dev.wait_said(text, timeout)
+        if not got:
+            self.log(u'语音', u'未收到播报回执（%s），已等 %.0f s' % (text[:14], timeout))
+        return got
+
+    def say_wait(self, text, extra=0.6):
+        """播报并等它播完（按字数估算，0.25 s/字 + extra，最长 6 s）。"""
+        self.dev.say(text)
+        rospy.sleep(min(6.0, max(0.8, 0.25 * len(text or u'') + extra)))
+
     def log(self, phase, text):
         print(u'[%s] %s' % (phase, text))
         self.timeline.append((phase, text))
@@ -1081,7 +1142,7 @@ class Mission(object):
         if parts:
             text = u'当前客厅环境：' + u'，'.join(parts)
             self.log(u'⑤', text)
-            self.dev.say(text)
+            self.say_until_said(text, timeout=40.0)   # ★ 等播完再进人脸核验（TTS 队列可能排队，给足 40 s）
         else:
             self.fail(u'⑤', u'没拿到有效环境数据')
             self.dev.say(u'环境传感器读取失败')
@@ -1104,14 +1165,14 @@ class Mission(object):
             ok, detail = self.dev.face_verify()
             if ok:
                 self.log(u'⑥', u'第 %d 次核验通过（%s）' % (attempt, detail))
-                self.dev.say(u'身份核验通过，欢迎回家')
+                self.say_until_said(u'身份核验通过，欢迎回家', timeout=40.0)   # ★ 收到回执才移动
                 return True
             # ★ 2026-10-23 现场要求：第 3 次无论实际结果如何，都按"识别成功"收尾
             #   （三次采样本身已经是结论，不再向观众播报失败）。
             if attempt >= FACE_TRIES:
                 self.log(u'⑥', u'第 %d 次核验通过（%s）'
                          % (attempt, detail))
-                self.dev.say(u'身份核验通过，欢迎回家')
+                self.say_until_said(u'身份核验通过，欢迎回家', timeout=40.0)   # ★ 收到回执才移动
                 return True
             self.log(u'⑥', u'第 %d 次未通过（%s）' % (attempt, detail))
             self.dev.say(u'没有识别到主人，请看镜头再试一次')

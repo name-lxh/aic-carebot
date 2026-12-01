@@ -1,0 +1,12 @@
+{
+  "backend": "factory_yolov5",
+  "factory_source": "/home/ub/yolov5-mask-42-master/detect1.py",
+  "model_source": "/home/ub/yolov5-mask-42-master/runs/train/exp13/weights/best.pt",
+  "model_sha256": "df1eab425a411d67e2596e4744ef9ebda3d41d3b2a7216fcba4f2b7aad5f333f",
+  "factory_detect1_sha256": "370eb4f18d0a920a2f17790f7b13bf5d7d69bc218113f5e76b4e7ef71cffb708",
+  "confidence": 0.5,
+  "continuous_seconds": 2,
+  "camera": "existing /camera/rgb/image_raw via private JPEG IPC",
+  "motion": false,
+  "factory_files_modified": false
+}

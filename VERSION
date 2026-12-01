@@ -1,0 +1,28 @@
+V134-FINAL  （默认比赛版本 / competition default）
+------------------------------------------------------------------
+提交 commit : 1ccc814
+验证       : 全流程 291.2 s，零失败
+             · 二维码：命中
+             · 人脸：第 1 次 100% 通过（播报"欢迎回家"回执后才移动）
+             · 厨房：烟雾正常 + 风扇开启
+             · 卧室：电灯 + 窗帘开启；无心率数据时静默
+             · 书房：漏水正常
+             · 语音：会话/指令全部命中
+             · 跌倒：第 1 次检测 20 帧确认 + 完整呼救流程
+             · 回起点：成功
+
+包含的关键改动（自 V131 起）
+  1. 相机看门狗（camera_watchdog.py）：4~5 s 无帧自动重启 astra
+  2. 窗帘方向对调：on_state=closed / off_state=open，open->close_cover
+  3. 心率/呼吸无数据时不播报（HR_SAY_FALLBACK=False）
+  4. 严格播报回执：tts_play 播完发 /voice/said，任务等到回执才移动；
+     收不到"欢迎回家"回执则在人脸点原地等满 40 s
+  5. kill_all_ros.sh：先杀相机/速度看门狗，再清 ROS（防栈错乱）；
+     并覆盖 m36/voice_dialog/asr_relay/tts_play/vosk_asr
+  6. 风扇/电灯智能插座对调：
+       light_bedroom  -> switch.kai_guan_2
+       fan_kitchen    -> switch.zhi_neng_cha_zuo_kai_guan_1
+
+比赛启动命令
+  bash ~/Hajimi/LXH/_tools/kill_all_ros.sh
+  bash ~/start.sh

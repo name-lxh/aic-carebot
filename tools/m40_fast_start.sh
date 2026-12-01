@@ -119,6 +119,8 @@ setsid nohup rosrun move_base move_base __name:=move_base scan:=/scan_filtered \
 
 # ★ 2026-10-23：速度看门狗（底盘会锁存最后速度，没人发指令时必须补零）
 ( setsid nohup python2 -u "$LXH/_tools/vel_watchdog.py" > /tmp/f_wd.log 2>&1 < /dev/null & )
+# ★ 2026-12-01：相机看门狗（astra 长时间运行会停发帧，5 s 无帧自动重启）
+( setsid nohup python2 -u "$LXH/_tools/camera_watchdog.py" > /tmp/f_cam_wd.log 2>&1 < /dev/null & )
 
 # 业务节点（相机起来后自动连上）
 setsid nohup roslaunch carebot_qr qr_detect.launch        > /tmp/f_qr.log    2>&1 < /dev/null &

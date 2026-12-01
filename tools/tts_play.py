@@ -119,6 +119,7 @@ class OfflineVoice(object):
         self.keys = sorted(pairs.keys(), key=len, reverse=True)
         self.paths = pairs
         self.queue = Queue.Queue()
+        self.said_pub = None      # 由 main() 注入（播报完成回执）
         self.worker = threading.Thread(target=self._run)
         self.worker.daemon = True
         self.worker.start()
@@ -212,6 +213,9 @@ class OfflineVoice(object):
                 continue
             try:
                 self.say(text)
+                # ★ 2026-12-01：播完发回执，任务侧用它判断"这句真的播出去了"
+                if self.said_pub is not None:
+                    self.said_pub.publish(String(data=(text or u'').encode('utf-8')))
             except Exception as exc:
                 print(u'[tts] 播报异常：%r' % exc)
 
@@ -219,6 +223,7 @@ class OfflineVoice(object):
 def main():
     rospy.init_node('tts_play', anonymous=True)
     voice = OfflineVoice()
+    voice.said_pub = rospy.Publisher('/voice/said', String, queue_size=20)
     rospy.Subscriber('/voice/say', String, lambda m: voice.queue.put(
         m.data.decode('utf-8') if isinstance(m.data, str) else m.data),
         queue_size=20)
